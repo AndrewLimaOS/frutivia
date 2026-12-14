@@ -67,10 +67,10 @@ footer{text-align:center;font-size:.92rem;opacity:.85}
 <div class="badge" data-i18n="badge">✨ Primeira ISO Linux gerada no Muse</div>
 <p class="slogan" data-i18n="slogan">O vidro voltou. O futuro também. · La vida nova es bona.</p>
 <p class="tag" data-i18n="hero">Uma distribuição Linux derivada do <strong>Debian 13 (trixie)</strong>, com <strong>KDE Plasma 6</strong> e identidade visual própria inspirada na estética <strong>Frutiger Aero</strong> — o vidro azulado do Windows Vista/7 encontra o Liquid Glass, com auroras, bolhas, água cristalina e natureza luminosa.</p>
-<a class="btn" data-i18n="download" href="https://github.com/AthrioRomania/frutivia/releases">Em breve no GitHub Releases — Athrio testa primeiro</a>
+<a class="btn" data-i18n="download" href="#download">⬇ Baixar a ISO Live Preview 0.2.0 — Beta Preview em breve no Internet Archive</a>
 <a class="btn secondary" href="#doar" data-i18n="support">💚 Apoiar</a>
-<p><strong>frutivia-0.1.4-live-preview-amd64.iso</strong> · 1,87 GiB (2.003.236.864 bytes) · amd64 · BIOS + UEFI<br>
-SHA256: <span class="sha">1f3fdc925fc2d0d22a4abe0f4b283dc4ce928de993b16f2824f6c6ecbfea56fc</span></p>
+<p><strong>frutivia-0.2.0-live-preview-amd64.iso</strong> · 1,87 GiB (2.003.269.632 bytes) · amd64 · BIOS + UEFI<br>
+SHA256: <span class="sha">0de5455bac6dea2717d4825d8a01fd60b002b8f80a8f66b8dad6ea4643624e59</span></p>
 </section>
 
 <section class="glass"><h2 data-i18n="themesT">Dois temas, um sistema</h2><div class="grid">
@@ -97,10 +97,10 @@ SHA256: <span class="sha">1f3fdc925fc2d0d22a4abe0f4b283dc4ce928de993b16f2824f6c6
 <li>GPU com suporte a composição para transparência/blur; sem ela, use o modo seguro gráfico e o fallback opaco</li></ul>
 <p><strong>No QEMU:</strong></p>
 <pre>qemu-system-x86_64 -m 4096 -smp 2 -enable-kvm \
-  -cdrom frutivia-0.1.4-live-preview-amd64.iso -boot d -vga virtio -display gtk</pre>
+  -cdrom frutivia-0.2.0-live-preview-amd64.iso -boot d -vga virtio -display gtk</pre>
 <p><strong>Em pendrive (Linux):</strong> confira o dispositivo com <code>lsblk</code> antes — errar apaga o disco errado.</p>
-<pre>sudo dd if=frutivia-0.1.4-live-preview-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
-<p>No Windows, use Rufus ou balenaEtcher em modo DD/imagem. Verifique o download: <code>sha256sum frutivia-0.1.4-live-preview-amd64.iso</code> deve bater com o SHA256 acima.</p></section>
+<pre>sudo dd if=frutivia-0.2.0-live-preview-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
+<p>No Windows, use Rufus ou balenaEtcher em modo DD/imagem. Verifique o download: <code>sha256sum frutivia-0.2.0-live-preview-amd64.iso</code> deve bater com o SHA256 acima.</p></section>
 
 <section class="glass"><h2 data-i18n="gamesT">Jogos clássicos e apps do Windows</h2>
 <ul>
@@ -160,4 +160,4 @@ sudo apt install frutivia</pre></section>
 </div><div class="pix-qr" id="pix-qr"></div></div></section>
 
 <footer data-i18n="footer">Frutivia — projeto de Andrew Lima, construído com a Muse. Debian é marca do projeto Debian; este é um derivado independente, sem arquivos proprietários da Microsoft ou da Apple.</footer>
-</main><section class="glass"><h2 data-i18n="dlT">Download oficial</h2><p>O endereço definitivo planejado da ISO é o <strong>GitHub Releases</strong> (a ISO tem 1,87 GiB (2.003.236.864 bytes), acima do limite de links temporários). O botão acima só passa a baixar algo depois do teste do Athrio e da publicação.</p><p><strong>Athrio testa primeiro: nada foi publicado ainda e nenhum download está prometido.</strong> Edições: principal amd64 0.1.4 (acima); <strong>Legacy 32-bit</strong> (Debian 12, Pentium/Core Duo) — <code>aurora-aero-os-legacy-32bit-20261212.iso</code>, 962.320.384 bytes, SHA256 <span class="sha">c4fcdab8d1dc7803f528caa2153392b9e00e191ef7385383e2075c5c89869577</span>; <strong>Gaming em breve</strong> (flavor pronto, ISO ainda não construída); <strong>Modo TV</strong> é pacote opcional de um clique, não edição separada. 71 idiomas verificados (<code>locale -a</code> = 74 linhas) e seletor deste site com 71 entradas. Créditos oficiais: Andrew Lima. O selo “Primeira ISO Linux gerada no Muse” é classificação/marco do projeto, sem certificação oficial. Repositório apt próprio em <a href="repo/">site/repo</a>.</p></section><script src="i18n.js"></script><script src="donate.js"></script></body></html>
+</main><section class="glass" id="download"><h2 data-i18n="dlT">Download oficial</h2><p>A <strong>0.2.0 Beta Preview</strong> será publicada no <strong>Internet Archive</strong> — o botão acima passa a apontar para lá assim que o item estiver no ar. Nada de download quebrado: enquanto isso, este site é o anúncio oficial.</p><p>Edições da 0.2.0: <strong>Principal amd64</strong> — <code>frutivia-0.2.0-live-preview-amd64.iso</code>, 2.003.269.632 bytes, SHA256 <span class="sha">0de5455bac6dea2717d4825d8a01fd60b002b8f80a8f66b8dad6ea4643624e59</span>; <strong>Gaming amd64</strong> — <code>frutivia-gaming-0.2.0-live-preview-amd64.iso</code>, SHA256 <span class="sha">63f77fa65e227e91461d65f62f257f03f5439bec403d0739ebe7068a40bd4c7f</span>; <strong>Legacy 32-bit</strong> (Debian 12, Pentium/Core Duo, com instalador e persistência) — <code>frutivia-legacy-32bit-20261213.iso</code>, 962.533.376 bytes, SHA256 <span class="sha">ebc472e15cbf381d4b97c1ca30e522c2216fb2a195921d0f65b9e7ecd9fee30c</span>. <strong>Modo TV</strong> é pacote opcional de um clique, não edição separada. 71 idiomas verificados e seletor deste site com 71 entradas. Créditos oficiais: Andrew Lima. O selo “Primeira ISO Linux gerada no Muse” é classificação/marco do projeto, sem certificação oficial.</p></section><script src="i18n.js"></script><script src="donate.js"></script></body></html>
