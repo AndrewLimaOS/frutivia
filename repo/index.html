@@ -1,27 +1,32 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Repositório APT — Frutivia</title>
-<meta name="description" content="Repositório APT próprio da Frutivia (Debian 13 + KDE Plasma 6): temas Frutivia Glass/Liquid Glass, branding, fonte Selawik, idiomas Panromana/Pangermanika/Pansinika e Wallpaper Studio.">
+<title>APT Repository — Frutivia</title>
+<meta name="description" content="Frutivia's own APT repository (Debian 13 + KDE Plasma 6): Frutivia Glass/Liquid Glass themes, branding, Selawik font, Panromana/Pangermanika/Pansinika languages and Wallpaper Studio. Install the full Frutivia set on any Debian 13 or WSL.">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Roboto,sans-serif;color:#07304a;background:linear-gradient(180deg,#bff1ff,#e8fbff 45%,#d8ffd8);min-height:100vh}
 main{max-width:980px;margin:0 auto;padding:32px 18px 64px}
 .glass{background:rgba(244,252,255,.58);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);border-radius:22px;box-shadow:0 18px 50px rgba(7,90,134,.22),inset 0 1px 0 #fff;padding:28px;margin:18px 0}
 h1{color:#075A86}h2{color:#075A86}code,pre{background:rgba(7,48,74,.92);color:#dff7ff;border-radius:12px}
-code{padding:2px 7px}pre{padding:16px;overflow:auto}pre code{background:none;padding:0}
+code{padding:2px 7px}pre{padding:16px;overflow:auto;direction:ltr;text-align:left}pre code{background:none;padding:0}
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid rgba(7,90,134,.25);vertical-align:top}
-.warn{border-left:6px solid #e0a100;background:rgba(255,244,200,.7);padding:12px 16px;border-radius:12px}
-.sha{word-break:break-all;font-family:ui-monospace,monospace}
+[dir="rtl"] th,[dir="rtl"] td{text-align:right}
+.sha{word-break:break-all;font-family:ui-monospace,monospace;direction:ltr;unicode-bidi:embed}
+.langbar{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+[dir="rtl"] .langbar{justify-content:flex-start}
+.langbar label{font-weight:700;color:#075A86}
+.langbar select{font:inherit;font-weight:600;color:#07304a;background:rgba(244,252,255,.75);border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:9px 16px;box-shadow:0 6px 18px rgba(7,90,134,.25),inset 0 1px 0 #fff;max-width:100%}
+.langbar select:focus-visible{outline:3px solid #075A86;outline-offset:2px}
+.i18n-notice{background:rgba(255,248,214,.8);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:12px 18px;margin:14px 0;box-shadow:0 8px 22px rgba(7,90,134,.18)}
 </style></head><body><main>
-<section class="glass"><h1>🫧 Repositório APT da Frutivia</h1>
-<p>Pacotes próprios do <strong>Frutivia</strong> — distribuição derivada do
-<strong>Debian 13 (trixie)</strong> com <strong>KDE Plasma 6</strong> e estética
-Frutiger Aero. Suite <code>frutivia</code>, componente <code>main</code>, amd64
-(todos os pacotes são <code>Architecture: all</code>). O índice
-(<code>InRelease</code>/<code>Release.gpg</code>) é assinado com a chave do projeto.</p>
-<p><strong>Endereço oficial:</strong> <code>https://frutivia.pages.dev/repo</code> (Cloudflare Pages). <strong>Espelho reserva:</strong> <code>https://andrewlimaos.github.io/frutivia/repo</code> (GitHub Pages, mesma árvore e mesma assinatura).</p></section>
+<div class="langbar"><label for="lang-select" data-i18n="langLabel">Language</label><select id="lang-select" aria-label="Language / Idioma"></select></div>
+<p class="i18n-notice" id="i18n-notice" role="status" hidden></p>
 
-<section class="glass"><h2>Como usar (Debian 13 / Frutivia)</h2>
+<section class="glass"><h1 data-i18n="title">🫧 Frutivia APT Repository</h1>
+<p data-i18n="intro">Frutivia's own packages — a distribution derived from <strong>Debian 13 (trixie)</strong> with <strong>KDE Plasma 6</strong> and Frutiger Aero aesthetics. Suite <code>frutivia</code>, component <code>main</code>, amd64 (every package is <code>Architecture: all</code>). The index (<code>InRelease</code>/<code>Release.gpg</code>) is signed with the project key.</p>
+<p data-i18n="addr"><strong>Official address:</strong> <code>https://frutivia.pages.dev/repo</code> (Cloudflare Pages). <strong>Backup mirror:</strong> <code>https://andrewlimaos.github.io/frutivia/repo</code> (GitHub Pages, same tree and same signature).</p></section>
+
+<section class="glass"><h2 data-i18n="howT">How to use (Debian 13 / Frutivia)</h2>
 <pre><code># 1) chave pública do projeto (confira o fingerprint abaixo!)
 sudo install -d -m 0755 /usr/share/keyrings
 curl -fsSL https://frutivia.pages.dev/repo/frutivia.asc \
@@ -40,36 +45,198 @@ EOF
 # 3) instalar o conjunto visual (ou pacotes individuais)
 sudo apt update
 sudo apt install frutivia</code></pre>
-<p>Na ISO da Frutivia a chave e a fonte já vêm instaladas
-(<code>/usr/share/keyrings/frutivia.gpg</code> e
-<code>/etc/apt/sources.list.d/frutivia.sources</code>); já apontando para o endereço oficial. Em qualquer Debian 13 ou WSL com Debian, os comandos acima instalam o conjunto Frutivia sem trocar de sistema.</p>
-<p><strong>Chave pública:</strong> <a href="frutivia.asc">frutivia.asc</a><br>
+<p data-i18n="isoNote">On the Frutivia ISO the key and the source already come installed (<code>/usr/share/keyrings/frutivia.gpg</code> and <code>/etc/apt/sources.list.d/frutivia.sources</code>), already pointing at the official address. On any Debian 13 or WSL with Debian, the commands above install the Frutivia set without switching systems.</p>
+<p><strong data-i18n="pubkey">Public key:</strong> <a href="frutivia.asc">frutivia.asc</a><br>
 <strong>Fingerprint:</strong> <span class="sha">9576 0784 4068 EE12 AC1F 8C24 A865 ED23 ED03 22F4</span></p></section>
 
-<section class="glass"><h2>Pacotes (13)</h2>
-<table><tr><th>Pacote</th><th>Versão</th><th>Arq.</th><th>Descrição</th><th>Tamanho</th></tr>
-<tr><td><a href="pool/main/f/fonts-selawik/fonts-selawik_0.1.0_all.deb"><code>fonts-selawik</code></a></td><td>0.1.0</td><td>all</td><td>Fonte Selawik (substituta livre da Segoe UI)</td><td>83 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia/frutivia_0.1.0_all.deb"><code>frutivia</code></a></td><td>0.1.0</td><td>all</td><td>Metapacote da Frutivia (temas, branding e fonte Selawik)</td><td>1 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-branding/frutivia-branding_0.1.1_all.deb"><code>frutivia-branding</code></a></td><td>0.1.1</td><td>all</td><td>Frutivia branding e papéis de parede</td><td>6045 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-gaming/frutivia-gaming_0.1.3_all.deb"><code>frutivia-gaming</code></a></td><td>0.1.3</td><td>all</td><td>Frutivia Gaming (metapacote gamer)</td><td>11 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-l10n-pangermanika/frutivia-l10n-pangermanika_0.1.0_all.deb"><code>frutivia-l10n-pangermanika</code></a></td><td>0.1.0</td><td>all</td><td>Locale Pangermanika (pgm_XX) da Frutivia</td><td>2 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-l10n-panromana/frutivia-l10n-panromana_0.1.0_all.deb"><code>frutivia-l10n-panromana</code></a></td><td>0.1.0</td><td>all</td><td>Locale Panromana (prm_XX) da Frutivia</td><td>3 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-l10n-pansinika/frutivia-l10n-pansinika_0.1.0_all.deb"><code>frutivia-l10n-pansinika</code></a></td><td>0.1.0</td><td>all</td><td>Locale Pansinika/Tongmun (psn_XX) da Frutivia</td><td>2 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-sounds/frutivia-sounds_0.1.0_all.deb"><code>frutivia-sounds</code></a></td><td>0.1.0</td><td>all</td><td>Esquemas de sons originais da Frutivia + Frutivia Sons</td><td>7692 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-sounds-legacy/frutivia-sounds-legacy_0.1.0_all.deb"><code>frutivia-sounds-legacy</code></a></td><td>0.1.0</td><td>all</td><td>Esquema de sons leve da Frutivia Legacy (32-bit)</td><td>601 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-themes/frutivia-themes_0.1.1_all.deb"><code>frutivia-themes</code></a></td><td>0.1.1</td><td>all</td><td>Frutivia Plasma themes (Frutivia Glass and Liquid Glass)</td><td>9527 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-tv/frutivia-tv_0.1.0_all.deb"><code>frutivia-tv</code></a></td><td>0.1.0</td><td>all</td><td>Modo TV da Frutivia (metapacote opcional)</td><td>11 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-tv-legacy/frutivia-tv-legacy_0.1.0_all.deb"><code>frutivia-tv-legacy</code></a></td><td>0.1.0</td><td>all</td><td>Modo TV leve da Frutivia Legacy (32-bit)</td><td>8 KiB</td></tr>
-<tr><td><a href="pool/main/f/frutivia-wallpaper-studio/frutivia-wallpaper-studio_0.1.0_all.deb"><code>frutivia-wallpaper-studio</code></a></td><td>0.1.0</td><td>all</td><td>Frutivia Wallpaper Studio (gerador de wallpapers Frutiger Aero)</td><td>11 KiB</td></tr></table>
-<p>Índices: <a href="dists/frutivia/InRelease">dists/frutivia/InRelease</a> ·
+<section class="glass"><h2 data-i18n="pkgsT">Packages (13)</h2>
+<table><tr><th data-i18n="thPkg">Package</th><th data-i18n="thVer">Version</th><th data-i18n="thArch">Arch.</th><th data-i18n="thDesc">Description</th><th data-i18n="thSize">Size</th></tr>
+<tr><td><a href="pool/main/f/fonts-selawik/fonts-selawik_0.1.0_all.deb"><code>fonts-selawik</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dFonts">Selawik font (free Segoe UI substitute)</td><td>83 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia/frutivia_0.1.0_all.deb"><code>frutivia</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dMeta">Frutivia metapackage (themes, branding and Selawik font)</td><td>1 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-branding/frutivia-branding_0.1.1_all.deb"><code>frutivia-branding</code></a></td><td>0.1.1</td><td>all</td><td data-i18n="dBranding">Frutivia branding and wallpapers</td><td>6045 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-gaming/frutivia-gaming_0.1.3_all.deb"><code>frutivia-gaming</code></a></td><td>0.1.3</td><td>all</td><td data-i18n="dGaming">Frutivia Gaming (gamer metapackage)</td><td>11 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-l10n-pangermanika/frutivia-l10n-pangermanika_0.1.0_all.deb"><code>frutivia-l10n-pangermanika</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dPgm">Frutivia Pangermanika locale (pgm_XX)</td><td>2 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-l10n-panromana/frutivia-l10n-panromana_0.1.0_all.deb"><code>frutivia-l10n-panromana</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dPrm">Frutivia Panromana locale (prm_XX)</td><td>3 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-l10n-pansinika/frutivia-l10n-pansinika_0.1.0_all.deb"><code>frutivia-l10n-pansinika</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dPsn">Frutivia Pansinika/Tongmun locale (psn_XX)</td><td>2 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-sounds/frutivia-sounds_0.1.0_all.deb"><code>frutivia-sounds</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dSounds">Original Frutivia sound schemes + Frutivia Sounds</td><td>7692 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-sounds-legacy/frutivia-sounds-legacy_0.1.0_all.deb"><code>frutivia-sounds-legacy</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dSoundsLegacy">Light Frutivia Legacy (32-bit) sound scheme</td><td>601 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-themes/frutivia-themes_0.1.1_all.deb"><code>frutivia-themes</code></a></td><td>0.1.1</td><td>all</td><td data-i18n="dThemes">Frutivia Plasma themes (Frutivia Glass and Liquid Glass)</td><td>9527 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-tv/frutivia-tv_0.1.0_all.deb"><code>frutivia-tv</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dTv">Frutivia TV Mode (optional metapackage)</td><td>11 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-tv-legacy/frutivia-tv-legacy_0.1.0_all.deb"><code>frutivia-tv-legacy</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dTvLegacy">Light Frutivia Legacy (32-bit) TV Mode</td><td>8 KiB</td></tr>
+<tr><td><a href="pool/main/f/frutivia-wallpaper-studio/frutivia-wallpaper-studio_0.1.0_all.deb"><code>frutivia-wallpaper-studio</code></a></td><td>0.1.0</td><td>all</td><td data-i18n="dStudio">Frutivia Wallpaper Studio (Frutiger Aero wallpaper generator)</td><td>11 KiB</td></tr></table>
+<p><span data-i18n="indexes">Indexes:</span> <a href="dists/frutivia/InRelease">dists/frutivia/InRelease</a> ·
 <a href="dists/frutivia/main/binary-amd64/Packages">Packages (amd64)</a> ·
 <a href="pool/main/">pool/main/</a></p></section>
 
-<section class="glass"><h2>Limites honestos</h2><ul>
-<li>Projeto independente, sem afiliação com Debian, Microsoft ou Apple; arte original, sem arquivos proprietários.</li>
-<li>Selawik é da Microsoft sob SIL Open Font License 1.1 (licença dentro do pacote <code>fonts-selawik</code>).</li>
-<li>Panromana/Pangermanika/Pansinika cobrem locale + camada Frutivia; o Plasma inteiro não está traduzido nelas.</li>
-<li>O Wallpaper Studio só gera imagem com a sua própria chave Higgsfield, com aviso de custo; <code>--dry-run</code> é offline.</li>
+<section class="glass"><h2 data-i18n="limitsT">Honest limits</h2><ul>
+<li data-i18n="lim1">Independent project, not affiliated with Debian, Microsoft or Apple; original artwork, no proprietary files.</li>
+<li data-i18n="lim2">Selawik is by Microsoft under the SIL Open Font License 1.1 (license inside the <code>fonts-selawik</code> package).</li>
+<li data-i18n="lim3">Panromana/Pangermanika/Pansinika cover the locale + Frutivia layer; the whole Plasma is not translated into them.</li>
+<li data-i18n="lim4">Wallpaper Studio only generates images with your own Higgsfield key, with a cost warning; <code>--dry-run</code> is offline.</li>
 </ul></section>
-<footer>Frutivia — projeto de Andrew Lima, construído com a Muse.</footer>
-</main></body></html>
+<footer><span data-i18n="footer">Frutivia — a project by Andrew Lima, built with Muse.</span> <a href="../" data-i18n="home">← Frutivia home</a></footer>
+</main>
+<script>
+/* Frutivia — página do repositório APT multilíngue, no padrão do site oficial:
+ * inglês principal (HTML estático), português completo no seletor, 71 locales
+ * listados (68 do sistema + prm/pgm/psn), escolha guardada em localStorage
+ * ("frutivia-lang", a mesma chave do site — a escolha atravessa as páginas).
+ * prm/pgm/psn: só vocabulário validado do projeto, descrição funcional do
+ * repositório; o restante cai para inglês com aviso visível de parcial, como
+ * nos demais locales ainda sem tradução desta página. Comandos, URIs,
+ * fingerprint e nomes de pacotes são idênticos em todas as línguas. */
+(function () {
+"use strict";
+var LOCALES = [
+  ["pt-BR","Português (Brasil)"],["pt-PT","Português (Portugal)"],
+  ["en-US","English (US)"],["en-GB","English (UK)"],
+  ["es-ES","Español (España)"],["es-MX","Español (México)"],
+  ["fr-FR","Français"],["it-IT","Italiano"],["de-DE","Deutsch"],
+  ["ca-ES","Català"],["ro-RO","Română"],["gl-ES","Galego"],
+  ["eu-ES","Euskara"],["oc-FR","Occitan"],["ja-JP","日本語"],
+  ["ko-KR","한국어"],["zh-CN","简体中文"],["zh-TW","繁體中文"],
+  ["ar-EG","العربية (مصر)","rtl"],["hi-IN","हिन्दी"],["ru-RU","Русский"],
+  ["uk-UA","Українська"],["nl-NL","Nederlands"],["pl-PL","Polski"],
+  ["tr-TR","Türkçe"],["id-ID","Bahasa Indonesia"],["vi-VN","Tiếng Việt"],
+  ["th-TH","ไทย"],["he-IL","עברית","rtl"],["fa-IR","فارسی","rtl"],
+  ["ur-PK","اردو","rtl"],["bn-IN","বাংলা"],["ta-IN","தமிழ்"],
+  ["te-IN","తెలుగు"],["ml-IN","മലയാളം"],["mr-IN","मराठी"],
+  ["gu-IN","ગુજરાતી"],["pa-IN","ਪੰਜਾਬੀ"],["kn-IN","ಕನ್ನಡ"],
+  ["or-IN","ଓଡ଼ିଆ"],["as-IN","অসমীয়া"],["si-LK","සිංහල"],
+  ["ne-NP","नेपाली"],["km-KH","ខ្មែរ"],["lo-LA","ລາວ"],
+  ["my-MM","မြန်မာ"],["ka-GE","ქართული"],["hy-AM","Հայերեն"],
+  ["am-ET","አማርኛ"],["el-GR","Ελληνικά"],["bg-BG","Български"],
+  ["sr-RS","Српски"],["hr-HR","Hrvatski"],["bs-BA","Bosanski"],
+  ["mk-MK","Македонски"],["sl-SI","Slovenščina"],["sk-SK","Slovenčina"],
+  ["cs-CZ","Čeština"],["hu-HU","Magyar"],["fi-FI","Suomi"],
+  ["sv-SE","Svenska"],["da-DK","Dansk"],["nb-NO","Norsk bokmål"],
+  ["et-EE","Eesti"],["lv-LV","Latviešu"],["lt-LT","Lietuvių"],
+  ["ga-IE","Gaeilge"],["cy-GB","Cymraeg"],
+  ["prm","Panromana"],["pgm","Pangermanika"],["psn","Pansinika / Tongmun 東文"]
+];
+var EN = {
+  langLabel:"Language", title:"🫧 Frutivia APT Repository",
+  intro:"Frutivia's own packages — a distribution derived from <strong>Debian 13 (trixie)</strong> with <strong>KDE Plasma 6</strong> and Frutiger Aero aesthetics. Suite <code>frutivia</code>, component <code>main</code>, amd64 (every package is <code>Architecture: all</code>). The index (<code>InRelease</code>/<code>Release.gpg</code>) is signed with the project key.",
+  addr:"<strong>Official address:</strong> <code>https://frutivia.pages.dev/repo</code> (Cloudflare Pages). <strong>Backup mirror:</strong> <code>https://andrewlimaos.github.io/frutivia/repo</code> (GitHub Pages, same tree and same signature).",
+  howT:"How to use (Debian 13 / Frutivia)",
+  isoNote:"On the Frutivia ISO the key and the source already come installed (<code>/usr/share/keyrings/frutivia.gpg</code> and <code>/etc/apt/sources.list.d/frutivia.sources</code>), already pointing at the official address. On any Debian 13 or WSL with Debian, the commands above install the Frutivia set without switching systems.",
+  pubkey:"Public key:", pkgsT:"Packages (13)",
+  thPkg:"Package", thVer:"Version", thArch:"Arch.", thDesc:"Description", thSize:"Size",
+  dFonts:"Selawik font (free Segoe UI substitute)",
+  dMeta:"Frutivia metapackage (themes, branding and Selawik font)",
+  dBranding:"Frutivia branding and wallpapers",
+  dGaming:"Frutivia Gaming (gamer metapackage)",
+  dPgm:"Frutivia Pangermanika locale (pgm_XX)",
+  dPrm:"Frutivia Panromana locale (prm_XX)",
+  dPsn:"Frutivia Pansinika/Tongmun locale (psn_XX)",
+  dSounds:"Original Frutivia sound schemes + Frutivia Sounds",
+  dSoundsLegacy:"Light Frutivia Legacy (32-bit) sound scheme",
+  dThemes:"Frutivia Plasma themes (Frutivia Glass and Liquid Glass)",
+  dTv:"Frutivia TV Mode (optional metapackage)",
+  dTvLegacy:"Light Frutivia Legacy (32-bit) TV Mode",
+  dStudio:"Frutivia Wallpaper Studio (Frutiger Aero wallpaper generator)",
+  indexes:"Indexes:", limitsT:"Honest limits",
+  lim1:"Independent project, not affiliated with Debian, Microsoft or Apple; original artwork, no proprietary files.",
+  lim2:"Selawik is by Microsoft under the SIL Open Font License 1.1 (license inside the <code>fonts-selawik</code> package).",
+  lim3:"Panromana/Pangermanika/Pansinika cover the locale + Frutivia layer; the whole Plasma is not translated into them.",
+  lim4:"Wallpaper Studio only generates images with your own Higgsfield key, with a cost warning; <code>--dry-run</code> is offline.",
+  footer:"Frutivia — a project by Andrew Lima, built with Muse.",
+  home:"← Frutivia home"
+};
+var PT = {
+  langLabel:"Idioma", title:"🫧 Repositório APT da Frutivia",
+  intro:"Pacotes próprios do <strong>Frutivia</strong> — distribuição derivada do <strong>Debian 13 (trixie)</strong> com <strong>KDE Plasma 6</strong> e estética Frutiger Aero. Suite <code>frutivia</code>, componente <code>main</code>, amd64 (todos os pacotes são <code>Architecture: all</code>). O índice (<code>InRelease</code>/<code>Release.gpg</code>) é assinado com a chave do projeto.",
+  addr:"<strong>Endereço oficial:</strong> <code>https://frutivia.pages.dev/repo</code> (Cloudflare Pages). <strong>Espelho reserva:</strong> <code>https://andrewlimaos.github.io/frutivia/repo</code> (GitHub Pages, mesma árvore e mesma assinatura).",
+  howT:"Como usar (Debian 13 / Frutivia)",
+  isoNote:"Na ISO da Frutivia a chave e a fonte já vêm instaladas (<code>/usr/share/keyrings/frutivia.gpg</code> e <code>/etc/apt/sources.list.d/frutivia.sources</code>), já apontando para o endereço oficial. Em qualquer Debian 13 ou WSL com Debian, os comandos acima instalam o conjunto Frutivia sem trocar de sistema.",
+  pubkey:"Chave pública:", pkgsT:"Pacotes (13)",
+  thPkg:"Pacote", thVer:"Versão", thArch:"Arq.", thDesc:"Descrição", thSize:"Tamanho",
+  dFonts:"Fonte Selawik (substituta livre da Segoe UI)",
+  dMeta:"Metapacote da Frutivia (temas, branding e fonte Selawik)",
+  dBranding:"Frutivia branding e papéis de parede",
+  dGaming:"Frutivia Gaming (metapacote gamer)",
+  dPgm:"Locale Pangermanika (pgm_XX) da Frutivia",
+  dPrm:"Locale Panromana (prm_XX) da Frutivia",
+  dPsn:"Locale Pansinika/Tongmun (psn_XX) da Frutivia",
+  dSounds:"Esquemas de sons originais da Frutivia + Frutivia Sons",
+  dSoundsLegacy:"Esquema de sons leve da Frutivia Legacy (32-bit)",
+  dThemes:"Temas Plasma da Frutivia (Frutivia Glass e Liquid Glass)",
+  dTv:"Modo TV da Frutivia (metapacote opcional)",
+  dTvLegacy:"Modo TV leve da Frutivia Legacy (32-bit)",
+  dStudio:"Frutivia Wallpaper Studio (gerador de wallpapers Frutiger Aero)",
+  indexes:"Índices:", limitsT:"Limites honestos",
+  lim1:"Projeto independente, sem afiliação com Debian, Microsoft ou Apple; arte original, sem arquivos proprietários.",
+  lim2:"Selawik é da Microsoft sob SIL Open Font License 1.1 (licença dentro do pacote <code>fonts-selawik</code>).",
+  lim3:"Panromana/Pangermanika/Pansinika cobrem locale + camada Frutivia; o Plasma inteiro não está traduzido nelas.",
+  lim4:"O Wallpaper Studio só gera imagem com a sua própria chave Higgsfield, com aviso de custo; <code>--dry-run</code> é offline.",
+  footer:"Frutivia — projeto de Andrew Lima, construído com a Muse.",
+  home:"← Página inicial da Frutivia"
+};
+/* prm/pgm/psn: descrição funcional do repositório só com vocabulário validado
+   (o mesmo do i18n.js do site) e nomes próprios mantidos; termos sem forma
+   aprovada (repositório/pacote/chave) ficam em inglês no restante da página. */
+var PARTIAL = {
+  "prm":{langLabel:"Lingua", title:"🫧 Frutivia — Debian 13 e KDE Plasma 6",
+    intro:"Frutivia es lo sistema novo por la maquina: Debian 13 e KDE Plasma 6, con Frutivia Glass e Liquid Glass. Los programas es claros como la agua clara, e la forma clara brila. Lo sistema es libre e gratuito, in formas Principal, Gaming, Legacy e Pro, e con Modo TV por la casa. Lo instalador Calamares instala lo sistema in la maquina. La donasion es opsional: lo sistema es gratuito por todos.",
+    howT:"Lo instalador in la maquina", pkgsT:"Los programas",
+    footer:"Frutivia — Andrew Lima. Lo sistema es libre e gratuito. La vida nova es bona."},
+  "pgm":{langLabel:"Pangermanika", title:"🫧 Frutivia — Debian 13 en KDE Plasma 6",
+    intro:"Frutivia is niw for din komputer: Debian 13 en KDE Plasma 6, mit Frutivia Glass en Liquid Glass. De fenster is klar en licht, als water en himel. It is frei en sonder geld. Principal, Gaming, Legacy en Pro is dar, en Modo TV is ok dar for dat hus. Mit Calamares kan du it in din komputer maken. Du mag geld geven, men du mut niht: it is frei for de folk.",
+    howT:"In din komputer maken", pkgsT:"Wat in de komputer is",
+    footer:"Frutivia — Andrew Lima. It is frei en sonder geld. Dat niw lif is god."},
+  "psn":{langLabel:"Tongmun-ngo 東文語", title:"🫧 Frutivia — Debian 13, KDE Plasma 6",
+    intro:"Frutivia: Debian 13, KDE Plasma 6. Pi yu Frutivia Glass, Liquid Glass: kwang, sui, ten ho. Pi mu chen: in pu mai pi. Pi yu: Principal, Gaming, Legacy, Pro; pi yu Modo TV. Calamares chak pi ip kun tek ki. In yo che, in che chen; in pu che, pi ho.",
+    howT:"Calamares chak pi ip ki", pkgsT:"Ki chung yu ha",
+    footer:"Frutivia — Andrew Lima. Pi mu chen. Sin seng ho."}
+};
+var NOTICE = "ℹ️ Partial translation: the main headings are translated, the rest of this page is shown in English (fallback).";
+var COMPLETE = {"en-US":EN,"en-GB":EN,"pt-BR":PT,"pt-PT":PT};
+var STORAGE_KEY = "frutivia-lang";
+function entry(code){for(var i=0;i<LOCALES.length;i++)if(LOCALES[i][0]===code)return LOCALES[i];return null;}
+function textFor(code,key){
+  if(COMPLETE[code]&&COMPLETE[code][key])return COMPLETE[code][key];
+  if(PARTIAL[code]&&PARTIAL[code][key])return PARTIAL[code][key];
+  return EN[key];
+}
+function apply(code){
+  var e=entry(code)||entry("en-US"); code=e[0];
+  document.documentElement.lang=code;
+  document.documentElement.dir=e[2]==="rtl"?"rtl":"ltr";
+  var nodes=document.querySelectorAll("[data-i18n]");
+  for(var i=0;i<nodes.length;i++){
+    var t=textFor(code,nodes[i].getAttribute("data-i18n"));
+    if(t!=null)nodes[i].innerHTML=t;
+  }
+  document.title=textFor(code,"title").replace("🫧 ","")+" — Frutivia";
+  var sel=document.getElementById("lang-select"); if(sel)sel.value=code;
+  var notice=document.getElementById("i18n-notice");
+  if(notice){
+    if(COMPLETE[code]){notice.hidden=true;notice.textContent="";}
+    else{notice.hidden=false;notice.textContent=NOTICE+" ["+e[1]+" · "+code+"]";}
+  }
+  try{localStorage.setItem(STORAGE_KEY,code);}catch(err){}
+  return code;
+}
+function init(){
+  var sel=document.getElementById("lang-select"); if(!sel)return;
+  for(var i=0;i<LOCALES.length;i++){
+    var opt=document.createElement("option");
+    opt.value=LOCALES[i][0];
+    opt.textContent=LOCALES[i][1]+" ("+LOCALES[i][0]+")"+(COMPLETE[LOCALES[i][0]]?"":" · partial");
+    sel.appendChild(opt);
+  }
+  sel.addEventListener("change",function(){apply(sel.value);});
+  var saved=null;
+  try{saved=localStorage.getItem(STORAGE_KEY);}catch(err){}
+  apply(saved&&entry(saved)?saved:"en-US");
+}
+if(typeof document!=="undefined"){
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);
+  else init();
+}
+if(typeof module!=="undefined"&&module.exports){
+  module.exports={LOCALES:LOCALES,EN:EN,PT:PT,PARTIAL:PARTIAL,COMPLETE:COMPLETE,textFor:textFor};
+}
+})();
+</script>
+</body></html>
