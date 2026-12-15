@@ -1,0 +1,8 @@
+# Cloudflare Pages: índices APT com cache curto (índice velho = erro de hash no apt update)
+/repo/dists/*
+  Cache-Control: public, max-age=300, must-revalidate
+/repo/frutivia.asc
+  Cache-Control: public, max-age=3600, must-revalidate
+# Pacotes são imutáveis por versão: cache longo
+/repo/pool/*
+  Cache-Control: public, max-age=31536000, immutable
