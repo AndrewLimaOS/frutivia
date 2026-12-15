@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,13 +7,13 @@
 <link rel="canonical" href="https://andrewlimaos.github.io/frutivia/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Frutivia — The glass is back">
-<meta property="og:description" content="Frutivia: Debian 13 + KDE Plasma 6 Linux with Frutiger Aero glass themes, 71 languages, Gaming and Legacy 32-bit editions. The first Linux ISO generated in Muse.">
+<meta property="og:description" content="Frutivia: Debian 13 + KDE Plasma 6 Linux with Frutiger Aero glass themes, 71 languages and four editions in preparation — Principal, Gaming, Legacy 32-bit and Pro. Version 1.0.0 is in development, not released yet.">
 <meta property="og:url" content="https://andrewlimaos.github.io/frutivia/">
 <meta property="og:image" content="https://andrewlimaos.github.io/frutivia/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Frutivia","operatingSystem":"Linux","applicationCategory":"OperatingSystem","author":{"@type":"Person","name":"Andrew Lima"},"description":"Debian 13 + KDE Plasma 6 Linux distribution with Frutiger Aero glass themes.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<meta name="description" content="Frutivia is a Debian 13 + KDE Plasma 6 Linux distribution with Frutiger Aero glass themes, 71 languages, Gaming and Legacy 32-bit editions. Free and open source.">
+<meta name="description" content="Frutivia is a Debian 13 + KDE Plasma 6 Linux distribution with Frutiger Aero glass themes, skeuomorphic icons, the Ocean sound theme and 71 languages. Principal, Gaming and Legacy editions are free and complete; a Pro edition is in preparation. Version 1.0.0 is in development.">
 <style>
 :root{--deep:#075A86;--cyan:#00A6D6;--sky:#8DE5F4;--aqua:#35B7A4;--green:#7CCB45;--white:#F4FCFF}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Roboto,sans-serif;color:#07304a;background:linear-gradient(180deg,#bff1ff 0%,#e8fbff 45%,#d8ffd8 100%);min-height:100vh}
@@ -55,109 +55,137 @@ footer{text-align:center;font-size:.92rem;opacity:.85}
 #pix-key{direction:ltr;unicode-bidi:embed}
 #pix-status{font-weight:700;color:var(--aqua);margin-inline-start:10px}
 .soon{opacity:.8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:16px;box-shadow:inset 0 1px 0 #fff}.card h3{margin:.2em 0;color:var(--deep)}.status{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,248,214,.85);font-weight:700}
 [dir="rtl"] pre,[dir="rtl"] code,[dir="rtl"] .sha{direction:ltr;unicode-bidi:embed}
 </style>
 </head>
 <body><div class="bubbles"></div><main>
-<div class="langbar"><label for="lang-select" data-i18n="langLabel">Idioma</label><select id="lang-select" aria-label="Language / Idioma"></select></div>
+<div class="langbar"><label for="lang-select" data-i18n="langLabel">Language</label><select id="lang-select" aria-label="Language / Idioma"></select></div>
 <p class="i18n-notice" id="i18n-notice" role="status" hidden></p>
 <section class="glass hero">
-<img class="logo" src="assets/logo.png" alt="Logo Frutivia">
+<img class="logo" src="assets/logo.png" alt="Frutivia orb logo">
 <h1>Frutivia</h1>
-<div class="badge" data-i18n="badge">✨ Primeira ISO Linux gerada no Muse</div>
-<p class="slogan" data-i18n="slogan">O vidro voltou. O futuro também. · La vida nova es bona.</p>
-<p class="tag" data-i18n="hero">Uma distribuição Linux derivada do <strong>Debian 13 (trixie)</strong>, com <strong>KDE Plasma 6</strong> e identidade visual própria inspirada na estética <strong>Frutiger Aero</strong> — o vidro azulado do Windows Vista/7 encontra o Liquid Glass, com auroras, bolhas, água cristalina e natureza luminosa.</p>
-<a class="btn" href="https://github.com/AndrewLimaOS/frutivia/releases/tag/0.2.0">⬇ GitHub Releases — 0.2.0 Beta Preview</a> <a class="btn secondary" href="https://archive.org/details/frutivia-0.2.0-live-preview-amd64">⬇ Internet Archive — 0.2.0 Beta Preview</a>
-<a class="btn secondary" href="#doar" data-i18n="support">💚 Apoiar</a>
-<p><strong>frutivia-0.2.0-live-preview-amd64.iso</strong> · 1,87 GiB (2.003.269.632 bytes) · amd64 · BIOS + UEFI<br>
-SHA256: <span class="sha">0de5455bac6dea2717d4825d8a01fd60b002b8f80a8f66b8dad6ea4643624e59</span></p>
+<div class="badge" data-i18n="badge">✨ The first Linux ISO generated in Muse</div>
+<p class="slogan" data-i18n="slogan">The glass is back. So is the future. · La vida nova es bona.</p>
+<p class="tag" data-i18n="hero">A Linux distribution derived from <strong>Debian 13 (trixie)</strong> with <strong>KDE Plasma 6</strong> and its own Frutiger Aero identity: a glass taskbar with blur and acrylic, skeuomorphic icons, auroras, bubbles and luminous nature — with English first, Portuguese in the selector and 71 languages in total.</p>
+<a class="btn" href="https://github.com/AndrewLimaOS/frutivia/releases/tag/0.2.0">⬇ Frutivia 0.2.0 Beta — GitHub Releases</a>
+<a class="btn" href="https://archive.org/details/frutivia-0.2.0-live-preview-amd64">⬇ Frutivia 0.2.0 Beta — Internet Archive</a>
+<a class="btn secondary" href="#doar" data-i18n="support">💚 Support</a>
+<p><span class="status">Frutivia 0.2.0 Beta Preview is available now on GitHub Releases and Internet Archive. Version 1.0.0 is still in development and has not been released.</span></p>
 </section>
 
-<section class="glass"><h2 data-i18n="themesT">Dois temas, um sistema</h2><div class="grid">
-<figure><img src="assets/preview-frutivia-glass.jpg" alt="Tema Frutivia Glass"><figcaption data-i18n="cap1">Frutivia Glass — vidro azulado, blur, reflexos e painel estilo taskbar.</figcaption></figure>
-<figure><img src="assets/preview-liquid-glass.jpg" alt="Tema Liquid Glass"><figcaption data-i18n="cap2">Liquid Glass — vidro fosco, bordas arredondadas, painel flutuante e aurora boreal.</figcaption></figure>
-<figure><img src="assets/wallpaper-frutivia-glass.jpg" alt="Papel de parede Frutivia Glass"><figcaption data-i18n="cap3">Papel de parede Frutivia Glass — céu aqua, bolhas e colinas verdes.</figcaption></figure>
-<figure><img src="assets/wallpaper-liquid-glass.jpg" alt="Papel de parede Liquid Glass"><figcaption data-i18n="cap4">Papel de parede Liquid Glass — aurora boreal refletida na água.</figcaption></figure>
-</div><p data-i18n="themesD">Os dois temas vêm instalados e podem ser trocados em Configurações do Sistema → Aparência → Tema Global, sem reiniciar. Há fallback opaco e modo de efeitos reduzidos para máquinas com GPU limitada.</p></section>
+<section class="glass"><h2 data-i18n="themesT">Two themes, one system</h2><div class="grid">
+<figure><img src="assets/preview-frutivia-glass.jpg" alt="Tema Frutivia Glass"><figcaption data-i18n="cap1">Frutivia Glass — bluish glass, blur, reflections and a taskbar-style panel.</figcaption></figure>
+<figure><img src="assets/preview-liquid-glass.jpg" alt="Tema Liquid Glass"><figcaption data-i18n="cap2">Liquid Glass — frosted glass, rounded edges, floating panel and northern lights.</figcaption></figure>
+<figure><img src="assets/wallpaper-frutivia-glass.jpg" alt="Papel de parede Frutivia Glass"><figcaption data-i18n="cap3">Frutivia Glass wallpaper — aqua sky, bubbles and green hills.</figcaption></figure>
+<figure><img src="assets/wallpaper-liquid-glass.jpg" alt="Papel de parede Liquid Glass"><figcaption data-i18n="cap4">Liquid Glass wallpaper — northern lights reflected on water.</figcaption></figure>
+<figure><img src="assets/icons-v2.jpg" alt="Frutivia orb logo and skeuomorphic icons v2 at real sizes"><figcaption data-i18n="cap5">New identity: the orb logo and skeuomorphic icons v2, drawn by code, readable down to 16 px.</figcaption></figure>
+<figure><img src="assets/wallpaper-preview.jpg" alt="Preview of the new Frutivia default wallpaper sample: aurora sky, glass bubbles and green hills"><figcaption data-i18n="cap6">Preview sample of the new default wallpaper — original procedural art, awaiting approval; not the system default yet.</figcaption></figure>
+</div><p data-i18n="themesD">Both themes come installed and can be switched in System Settings → Appearance → Global Theme, without restarting. There is an opaque fallback and a reduced-effects mode for machines with a limited GPU.</p></section>
 
-<section class="glass"><h2 data-i18n="insideT">O que tem dentro</h2>
+<section class="glass"><h2 data-i18n="editionsT">Four editions in preparation</h2>
+<div class="cards">
+<div class="card"><h3>Principal</h3><p>The main amd64 edition: KDE Plasma 6, Frutivia Glass and Liquid Glass, glass taskbar with blur/acrylic and the full app set. Free and complete.</p></div>
+<div class="card"><h3>Gaming</h3><p>Principal plus gaming libraries, classic games and the optional TV Mode for the living room. Free and complete.</p></div>
+<div class="card"><h3>Legacy 32-bit</h3><p>For old 32-bit hardware. The current Legacy uses LXQt; the next version moves to IceWM with the Frutivia Classic theme (gray relief, aqua accents, Selawik). Free and complete. Mirror: <a href="https://frutivia.neocities.org/">frutivia.neocities.org</a>.</p></div>
+<div class="card"><h3>Pro</h3><p>In preparation: preconfigured convenience (creation apps, virtualization and sync ready out of the box). The free editions stay complete — Pro never rescues a basic feature. No price and no date announced.</p></div>
+</div></section>
+
+<section class="glass"><h2 data-i18n="identityT">Identity and sound</h2>
 <ul>
-<li>Debian 13 (trixie) amd64, KDE Plasma 6, KWin com blur, SDDM</li>
-<li>Temas Frutivia Glass e Liquid Glass (Tema Global, Plasma Style, decorações Aurorae, cores, ícones e wallpapers próprios)</li>
+<li><strong>Orb logo</strong> — the saturated aurora orb is now the logo and the start-menu icon, drawn by code as original art.</li>
+<li><strong>Skeuomorphic icons v2</strong> — 43 original drawings covering 83 icon names per theme, with simplified variants at 16–24 px.</li>
+<li><strong>Glass taskbar</strong> — smooth glass bar with blur and acrylic, always-visible minimize/maximize/close buttons.</li>
+<li><strong>Ocean is the default sound theme</strong> (KDE), chosen in testing; the 14 original Frutivia sound schemes stay installed and selectable, with gentle accessibility profiles (soft / reduced / silent) and per-event volume. Legacy 32-bit keeps its own gentle scheme — Ocean needs Plasma 6.</li>
+</ul></section>
+
+<section class="glass"><h2 data-i18n="insideT">What's inside</h2>
+<ul>
+<li>Debian 13 (trixie) amd64, KDE Plasma 6, KWin blur, SDDM, Calamares installer</li>
+<li>Frutivia Glass and Liquid Glass themes (global theme, Plasma style, Aurorae decorations, colors, icons and wallpapers of our own)</li>
 <li>Firefox ESR, Dolphin, Konsole, Kate, VLC, Ark, Okular, Gwenview, git, python3</li>
-<li>Português do Brasil, teclado ABNT2, fuso America/Sao_Paulo</li>
-<li>Frutivia Wallpaper Studio: gere wallpapers Frutiger Aero com a API do Higgsfield usando sua própria chave — opcional, o sistema funciona 100% offline sem ela</li>
-<li>31 wallpapers originais, 14 esquemas de sons originais (padrão suave/acessível), Flatpak+Flathub e Snap no Discover, menu do Modo TV opcional</li>
-<li>71 idiomas verificados (<code>locale -a</code> = 74 linhas), incluindo Panromana, Pangermanika e Pansinika/Tongmun</li>
-<li>Usuário live <code>frutivia</code> / senha <code>frutivia</code>, com autologin só na sessão live</li>
+<li>English first, with Portuguese and 71 languages in the selector — including Panromana, Pangermanika and Pansinika/Tongmun, described functionally below, never with generic filler</li>
+<li>31 original wallpapers, Ocean sound theme by default plus 14 original Frutivia schemes, Flatpak+Flathub and Snap in Discover, optional TV Mode</li>
+<li>Wine included; WinBoat and Darling (macOS apps) as optional, experimental one-click setups using your own licensed images — no proprietary ISO ships with Frutivia</li>
+<li>Live user <code>frutivia</code> / password <code>frutivia</code>, autologin only in the live session</li>
 </ul></section>
 
-<section class="glass"><h2 data-i18n="reqT">Requisitos e como testar</h2>
-<ul><li>PC 64-bit (amd64), 2 GB de RAM no mínimo (4 GB recomendado para blur), pendrive de 2 GB ou mais</li>
-<li>GPU com suporte a composição para transparência/blur; sem ela, use o modo seguro gráfico e o fallback opaco</li></ul>
-<p><strong>No QEMU:</strong></p>
-<pre>qemu-system-x86_64 -m 4096 -smp 2 -enable-kvm \
-  -cdrom frutivia-0.2.0-live-preview-amd64.iso -boot d -vga virtio -display gtk</pre>
-<p><strong>Em pendrive (Linux):</strong> confira o dispositivo com <code>lsblk</code> antes — errar apaga o disco errado.</p>
-<pre>sudo dd if=frutivia-0.2.0-live-preview-amd64.iso of=/dev/sdX bs=4M status=progress oflag=sync</pre>
-<p>No Windows, use Rufus ou balenaEtcher em modo DD/imagem. Verifique o download: <code>sha256sum frutivia-0.2.0-live-preview-amd64.iso</code> deve bater com o SHA256 acima.</p></section>
+<section class="glass"><h2 data-i18n="reqT">Requirements and how to test</h2>
+<ul><li>64-bit PC (amd64), 2 GB RAM minimum (4 GB recommended for blur), USB stick of 2 GB or more; Legacy runs on 32-bit hardware</li>
+<li>GPU with compositing support for transparency/blur; without it, use the safe graphics mode and the opaque fallback</li></ul>
+<p>Verify the 0.2.0 ISO before writing the USB stick: <code>sha256sum &lt;iso&gt;</code> must match the SHA256 published next to the download. On Windows, use Rufus or balenaEtcher in DD/image mode; on Linux, check the device with <code>lsblk</code> first — the wrong device erases the wrong disk.</p></section>
 
-<section class="glass"><h2 data-i18n="gamesT">Jogos clássicos e apps do Windows</h2>
+<section class="glass"><h2 data-i18n="gamesT">Classic games and Windows apps</h2>
 <ul>
-<li><strong>Jogos estilo Windows 7</strong>: Paciência (Klondike, FreeCell, Spider), Xadrez, Campo Minado, Mahjong, Shisen, Reversi, Sudoku, Breakout e Squares</li>
-<li><strong>Wine 10.0</strong> incluído para rodar apps Windows</li>
-<li><strong>WinBoat opcional</strong>: Windows real em máquina virtual com apps integrados — instalador de um clique no menu, usando a ISO da sua licença</li>
-<li><strong>win4wine experimental</strong>: shell real do XP/Win7 sobre Wine, opcional e com a sua ISO legítima</li>
-<li>Nenhuma ISO do Windows acompanha a Frutivia — por licença, você aponta a sua na primeira execução</li>
+<li><strong>Windows 7-style games</strong>: Solitaire (Klondike, FreeCell, Spider), Chess, Minesweeper, Mahjong, Shisen, Reversi, Sudoku, Breakout and Squares</li>
+<li><strong>Wine</strong> included to run Windows apps</li>
+<li><strong>Optional WinBoat</strong>: real Windows in a virtual machine with integrated apps — one-click setup in the menu, using your own licensed ISO</li>
+<li><strong>Experimental Darling</strong>: runs macOS command-line binaries; the graphical part is still limited on Debian 13</li>
+<li>No Windows or macOS image ships with Frutivia — by license, you point to your own on first run</li>
 </ul></section>
 
-<section class="glass"><h2 data-i18n="win7T">Os programas do Windows 7, em versão livre</h2>
-<p>Explorer vira <strong>Dolphin</strong>, Paint vira <strong>KolourPaint</strong>, Bloco de Notas vira <strong>KWrite</strong>, Ferramenta de Captura vira <strong>Spectacle</strong>, Gerenciador de Tarefas vira <strong>Plasma System Monitor</strong> (Ctrl+Shift+Esc), Windows Update vira <strong>Discover</strong>, Media Player vira <strong>Elisa + Haruna/VLC</strong> — com sons Aero originais, atalhos Super+E/L e snap de janelas com Meta+setas. Equivalentes funcionais livres, não cópias proprietárias; LibreOffice e Kdenlive são opcionais de um clique pelo tamanho da ISO.</p></section>
+<section class="glass"><h2 data-i18n="win7T">The Windows 7 programs, in free versions</h2>
+<p>Explorer becomes <strong>Dolphin</strong>, Paint becomes <strong>KolourPaint</strong>, Notepad becomes <strong>KWrite</strong>, Snipping Tool becomes <strong>Spectacle</strong>, Task Manager becomes <strong>Plasma System Monitor</strong> (Ctrl+Shift+Esc), Windows Update becomes <strong>Discover</strong>, Media Player becomes <strong>Elisa + Haruna/VLC</strong> — with original Aero-style sounds, Super+E/L shortcuts and window snapping with Meta+arrows. Free functional equivalents, not proprietary copies; LibreOffice and Kdenlive are one click away in Discover.</p></section>
 
-<section class="glass"><h2 data-i18n="langsT">Idiomas do mundo inteiro — e a Panromana</h2>
-<p>Projetada para a maior compatibilidade de idiomas prática: dezenas de locales (do japonês ao árabe, do romeno ao hindi), fontes Noto para os scripts do mundo, entrada CJK com fcitx5 e Firefox traduzido. Fonte padrão <strong>Selawik</strong>, a substituta livre da Segoe UI.</p>
-<p>E um extra exclusivo: a <strong>Panromana</strong>, língua nova feita só de palavras compartilhadas entre as línguas românicas, entra como idioma do sistema (locale próprio + camada Frutivia; o restante cai para português).</p>
-<p><em>“Frutivia es lo sistema novo por la maquina: Debian 13 e KDE Plasma 6, con Frutivia Glass e Liquid Glass. Lo sistema es libre e gratuito, in tres formas: Principal, Legacy e Gaming, e con Modo TV por la casa.”</em></p></section>
+<section class="glass"><h2 data-i18n="langsT">Languages from all over the world — and Panromana</h2>
+<p>English is the main language, for an international audience; Portuguese stays in the selector, alongside dozens of locales (from Japanese to Arabic, Romanian to Hindi), Noto fonts for the world's scripts, CJK input with fcitx5 and a translated Firefox. Default font: <strong>Selawik</strong>, the free Segoe UI substitute.</p>
+<p>And an exclusive extra: <strong>Panromana</strong>, a new language built only from words shared across the Romance languages, ships as a system language — next to its sisters <strong>Pangermanika</strong> (Germanic) and <strong>Pansinika/Tongmun</strong> (Sino-xenic). On this site they describe the system for real — Debian 13 + KDE Plasma 6, glass themes, the four editions, the Calamares installer, free of charge — using only each language's validated vocabulary.</p>
+<p><em>“Frutivia es lo sistema novo por la maquina: Debian 13 e KDE Plasma 6, con Frutivia Glass e Liquid Glass. Lo sistema es libre e gratuito, in formas Principal, Gaming, Legacy e Pro, e con Modo TV por la casa.”</em></p>
+<p><em>La vida nova es bona. · Dat niw lif is god. · Sin seng ho.</em></p></section>
 
-<section class="glass"><h2 data-i18n="sistersT">Três línguas irmãs exclusivas — e instalador</h2>
-<p><strong>Panromana, Pangermanika e Pansinika/Tongmun</strong> entram como idiomas extras do sistema, ao lado de dezenas de idiomas conhecidos.</p>
-<p><em>La vida nova es bona. · Dat niw lif is god. · Sin seng ho.</em></p>
-<p>E agora com <strong>instalador Calamares</strong> personalizado: boas-vindas, idioma, teclado ABNT2, particionamento com confirmação, usuário e slideshow Frutiger Aero.</p></section>
+<section class="glass"><h2 data-i18n="sistersT">Three exclusive sister languages — and an installer</h2>
+<p><strong>Panromana, Pangermanika and Pansinika/Tongmun</strong> are extra system languages, next to dozens of known languages. The customized <strong>Calamares installer</strong> covers welcome, language, keyboard, partitioning with confirmation, user creation and a Frutiger Aero slideshow.</p></section>
 
-<section class="glass"><h2 data-i18n="repoT">Repositório APT próprio 🫧</h2>
-<p>A Frutivia tem um <strong>repositório APT próprio</strong> (suite <code>frutivia</code>, componente <code>main</code>), com índice assinado por chave GPG do projeto — fingerprint <span class="sha">9576 0784 4068 EE12 AC1F 8C24 A865 ED23 ED03 22F4</span>. São 13 pacotes: o metapacote <code>frutivia</code>, <code>frutivia-themes</code> e <code>frutivia-branding</code> (0.1.1), <code>fonts-selawik</code>, os idiomas <code>frutivia-l10n-panromana</code>, <code>frutivia-l10n-pangermanika</code> e <code>frutivia-l10n-pansinika</code>, <code>frutivia-wallpaper-studio</code>, <code>frutivia-gaming</code> (0.1.2), <code>frutivia-tv</code>/<code>frutivia-tv-legacy</code> e <code>frutivia-sounds</code>/<code>frutivia-sounds-legacy</code>.</p>
-<p>A chave pública e a fonte já vêm na ISO (<code>/usr/share/keyrings/frutivia.gpg</code> e <code>/etc/apt/sources.list.d/frutivia.sources</code>). <strong>Limite honesto:</strong> o repositório ainda não foi publicado num endereço definitivo — a URI na ISO é um placeholder (<code>example.org</code>) a trocar quando houver host; o teste local contra <code>file://</code> já passou (update assinado + download conferindo SHA256). Página completa do repositório, com instruções apt e lista de pacotes: <code>repo/index.html</code> no projeto.</p>
-<pre>sudo apt update
+<section class="glass"><h2 data-i18n="repoT">Our own APT repository 🫧</h2>
+<p>Frutivia has its <strong>own APT repository</strong> (suite <code>frutivia</code>, component <code>main</code>), with an index signed by the project's GPG key — fingerprint <span class="sha">9576 0784 4068 EE12 AC1F 8C24 A865 ED23 ED03 22F4</span> — carrying the themes, branding, Selawik font, the three sister languages, wallpapers, sounds, Gaming/TV packages and more.</p>
+<p>The repository is live at <code>https://frutivia.pages.dev/repo</code> (Cloudflare Pages), with a reserve mirror at <code>https://andrewlimaos.github.io/frutivia/repo</code> (GitHub Pages) — same tree, same signature. The public key and source already ship in the ISO, pointing at the official address. On any Debian 13 system — including Debian on WSL — you can install the Frutivia set without switching systems: fetch the key from <a href="repo/frutivia.asc">repo/frutivia.asc</a>, add the signed source below and install. Full instructions and package list: <a href="repo/">repo/</a>.</p>
+<pre>sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://frutivia.pages.dev/repo/frutivia.asc | sudo gpg --dearmor -o /usr/share/keyrings/frutivia.gpg
+sudo tee /etc/apt/sources.list.d/frutivia.sources &lt;&lt;'EOF'
+Types: deb
+URIs: https://frutivia.pages.dev/repo
+Suites: frutivia
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/frutivia.gpg
+EOF
+sudo apt update
 sudo apt install frutivia</pre></section>
 
-<section class="glass"><h2 data-i18n="limitsT">Limites desta Live Preview — leia antes</h2>
+<section class="glass"><h2 data-i18n="limitsT">Status — read first</h2>
 <ul>
-<li><strong>Instalador Calamares incluído; a sessão live em si <strong>não tem persistência</strong>: arquivos da sessão live somem ao desligar.</li>
-<li>É uma prévia para testar visual, desempenho e base — não é uma distro pronta para uso diário.</li>
-<li>Só firmware livre por padrão: Wi-Fi de alguns notebooks pode não funcionar no live.</li>
-<li>Transparência/blur valem para o Plasma/KWin; nem todo app GTK, Electron ou Flatpak fica translúcido.</li>
-<li>Nenhuma chave de API vem na ISO. O Wallpaper Studio só gera imagem se você configurar sua própria chave Higgsfield, com aviso de custo antes.</li>
+<li><strong>Version 1.0.0 is in development and has not been released.</strong> The downloadable public version is the 0.2.0 Beta Preview; test it in a virtual machine first.</li>
+<li>Known 0.2.0 issues: window buttons may not appear in VMware and VirtualBox, glass surfaces can glitch on virtual GPUs, and the volume test sound is missing (the audio driver itself works). Fixes are queued for 1.0.0.</li>
+<li>The live session has no persistence by default (Legacy offers a persistence entry); files from the live session vanish on shutdown unless you install.</li>
+<li>Free firmware by default: Wi-Fi on some laptops may not work in the live session.</li>
+<li>Transparency/blur apply to Plasma/KWin; not every GTK, Electron or Flatpak app becomes translucent.</li>
 </ul></section>
 
-<section class="glass" id="doar"><h2 data-i18n="donateT">Apoie a Frutivia 💚</h2>
-<p data-i18n="donateD">A Frutivia é gratuita e sempre será. Doar é totalmente voluntário: não compra recursos, prioridade nem datas — só ajuda a cobrir custos de IA, hospedagem e testes. Obrigado por considerar!</p>
+<section class="glass" id="doar"><h2 data-i18n="donateT">Support Frutivia 💚</h2>
+<p data-i18n="donateD">Frutivia is free and always will be. Donating is entirely voluntary: it doesn't buy features, priority or dates — it only helps cover AI, hosting and testing costs. Thanks for considering it!</p>
 <div class="donate-grid"><div>
-<p><strong data-i18n="donateAmount">Valor da doação</strong></p>
+<p><strong data-i18n="donateAmount">Donation amount</strong></p>
 <div class="amounts" role="group" aria-label="Pix">
-<button type="button" data-amount="" aria-pressed="true"><span data-i18n="donateFree">Valor livre</span></button>
+<button type="button" data-amount="" aria-pressed="true"><span data-i18n="donateFree">Any amount</span></button>
 <button type="button" data-amount="5" aria-pressed="false">R$ 5</button>
 <button type="button" data-amount="10" aria-pressed="false">R$ 10</button>
 <button type="button" data-amount="25" aria-pressed="false">R$ 25</button>
 <button type="button" data-amount="50" aria-pressed="false">R$ 50</button>
 </div>
-<p data-i18n="donateScan">Escaneie o QR ou copie o código no app do seu banco. Confira o recebedor: ANDREW LIMA (Brasília).</p>
-<p><span data-i18n="donateKeyLabel">Chave Pix (e-mail)</span>: <code id="pix-key">athrioromagna@gmail.com</code>
-<button type="button" class="copybtn" id="pix-copy-key" data-i18n="donateCopyKey">Copiar chave</button></p>
+<p data-i18n="donateScan">Scan the QR code or copy the code into your banking app. Check the recipient: ANDREW LIMA (Brasília).</p>
+<p><span data-i18n="donateKeyLabel">Pix key (e-mail)</span>: <code id="pix-key">athrioromagna@gmail.com</code>
+<button type="button" class="copybtn" id="pix-copy-key" data-i18n="donateCopyKey">Copy key</button></p>
 <textarea id="pix-code" rows="3" readonly aria-label="Código Pix (copia e cola)"></textarea>
-<button type="button" class="copybtn" id="pix-copy-code" data-i18n="donateCopyCode">Copiar código Pix</button><span id="pix-status" role="status" aria-live="polite"></span>
-<p class="soon" data-i18n="donateSoon">PayPal, Ko-fi e cartão de crédito: em breve. Por enquanto, só Pix.</p>
+<button type="button" class="copybtn" id="pix-copy-code" data-i18n="donateCopyCode">Copy Pix code</button><span id="pix-status" role="status" aria-live="polite"></span>
+<p class="soon" data-i18n="donateSoon">PayPal, Ko-fi and credit card: coming soon. For now, Pix only.</p>
 <noscript><p>Pix: chave <code>athrioromagna@gmail.com</code> (ANDREW LIMA, Brasília) — ative o JavaScript para o QR e o código copia e cola.</p></noscript>
 </div><div class="pix-qr" id="pix-qr"></div></div></section>
 
-<footer data-i18n="footer">Frutivia — projeto de Andrew Lima, construído com a Muse. Debian é marca do projeto Debian; este é um derivado independente, sem arquivos proprietários da Microsoft ou da Apple.</footer>
-</main><section class="glass" id="download"><h2 data-i18n="dlT">Download oficial</h2><p>A <strong>0.2.0 Beta Preview</strong> já está disponível para download. A <strong>1.0.0</strong> segue em desenvolvimento — ainda não foi lançada. Baixe pelos dois espelhos oficiais, lado a lado:</p><p><a class="btn" href="https://github.com/AndrewLimaOS/frutivia/releases/tag/0.2.0">⬇ GitHub Releases — 0.2.0</a> <a class="btn secondary" href="https://archive.org/details/frutivia-0.2.0-live-preview-amd64">⬇ Internet Archive — 0.2.0</a></p><p>Edições da 0.2.0: <strong>Principal amd64</strong> — <code>frutivia-0.2.0-live-preview-amd64.iso</code>, 2.003.269.632 bytes, SHA256 <span class="sha">0de5455bac6dea2717d4825d8a01fd60b002b8f80a8f66b8dad6ea4643624e59</span>; <strong>Gaming amd64</strong> — <code>frutivia-gaming-0.2.0-live-preview-amd64.iso</code>, SHA256 <span class="sha">63f77fa65e227e91461d65f62f257f03f5439bec403d0739ebe7068a40bd4c7f</span>; <strong>Legacy 32-bit</strong> (Debian 12, Pentium/Core Duo, com instalador e persistência) — <code>frutivia-legacy-32bit-20261213.iso</code>, 962.533.376 bytes, SHA256 <span class="sha">ebc472e15cbf381d4b97c1ca30e522c2216fb2a195921d0f65b9e7ecd9fee30c</span>. <strong>Modo TV</strong> é pacote opcional de um clique, não edição separada. 71 idiomas verificados e seletor deste site com 71 entradas. Créditos oficiais: Andrew Lima. O selo “Primeira ISO Linux gerada no Muse” é classificação/marco do projeto, sem certificação oficial.</p></section><script src="i18n.js"></script><script src="donate.js"></script></body></html>
+<section class="glass"><h2 data-i18n="dlT">Official download</h2>
+<p><strong>Frutivia 0.2.0 — Beta Preview</strong> is available from two official mirrors. Test it in a virtual machine first; version 1.0.0 is still in development and has not been released.</p>
+<p><a class="btn" href="https://github.com/AndrewLimaOS/frutivia/releases/tag/0.2.0">⬇ GitHub Releases</a>
+<a class="btn" href="https://archive.org/details/frutivia-0.2.0-live-preview-amd64">⬇ Internet Archive</a></p>
+<p>GitHub Releases carries Principal (amd64) and Legacy 32-bit. Internet Archive carries Principal, Gaming (amd64) and Legacy 32-bit. Legacy mirror: <a href="https://frutivia.neocities.org/">frutivia.neocities.org</a>. Official credits: Andrew Lima. The “first Linux ISO generated in Muse” badge is the project's own classification/milestone, without official certification.</p></section>
+
+<footer data-i18n="footer">Frutivia — a project by Andrew Lima, built with Muse. Debian is a trademark of the Debian project; this is an independent derivative, with no proprietary Microsoft or Apple files.</footer>
+</main><script src="i18n.js"></script><script src="donate.js"></script></body></html>

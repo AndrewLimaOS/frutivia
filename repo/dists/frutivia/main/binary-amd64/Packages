@@ -1,0 +1,281 @@
+Package: fonts-selawik
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 248
+Depends: fontconfig
+Filename: pool/main/f/fonts-selawik/fonts-selawik_0.1.0_all.deb
+Size: 85320
+MD5sum: d65861af50e45c2b3d4ca052b42aaea6
+SHA1: 36161cc1b6c4a11624584064f22bb6820414e19f
+SHA256: 151185dde4d57b8407d26b84f9f9a77da35abd8f5f3d542c2c12c33c2f9c1466
+Section: fonts
+Priority: optional
+Description: Fonte Selawik (substituta livre da Segoe UI)
+ Selawik da Microsoft, licenciada sob SIL Open Font License 1.1,
+ como fonte sans-serif padrão da Frutivia, com regra fontconfig
+ 60-frutivia-selawik.conf (Noto como fallback de cobertura).
+
+Package: frutivia
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 12
+Depends: frutivia-themes, frutivia-branding, fonts-selawik, frutivia-sounds
+Recommends: frutivia-l10n-panromana, frutivia-l10n-pangermanika, frutivia-l10n-pansinika, frutivia-wallpaper-studio
+Conflicts: aurora-aero-os
+Replaces: aurora-aero-os
+Filename: pool/main/f/frutivia/frutivia_0.1.0_all.deb
+Size: 1196
+MD5sum: 3fbd97d5a9c4ae2f0cf11c27fad70540
+SHA1: 5a0cb1ea7d0710fb7a0fcf8ed649c6dde289e289
+SHA256: 504f4189c689d438afe3f58a34e0daf57a1b038af349ea9657bc3685604bbae0
+Section: metapackages
+Priority: optional
+Description: Metapacote da Frutivia (temas, branding e fonte Selawik)
+ Instala o conjunto visual e sonoro da Frutivia sobre o Debian 13 com
+ KDE Plasma 6: temas Frutivia Glass/Liquid Glass, branding e a fonte
+ Selawik. Recomenda os idiomas extras e o Wallpaper Studio.
+
+Package: frutivia-branding
+Version: 0.1.1
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Conflicts: aurora-aero-branding
+Breaks: frutivia-themes (<< 0.1.2)
+Replaces: frutivia-themes (<< 0.1.2), aurora-aero-branding
+Filename: pool/main/f/frutivia-branding/frutivia-branding_0.1.1_all.deb
+Size: 6190318
+MD5sum: 3596b0f1522251c1920222d47988d472
+SHA1: 915b78d842e606a6d6880ac0fd405a80587c9b13
+SHA256: 7544a171d5d983c871d85d8f113429ce7e34559ca125dbd1dc37552187485c67
+Description: Frutivia branding e papéis de parede
+ Branding da Frutivia (Debian 13 + KDE Plasma 6): coleção
+ original de 31 papéis de parede 1920x1080 (5 temas no espírito do
+ Windows 7, países, Frutivia Glass/Liquid Glass e logo Frutivia Harmony em
+ destaque) como pacotes Plasma em /usr/share/wallpapers, symlinks em
+ /usr/share/backgrounds e /usr/share/lxqt/wallpapers, catálogo JSON,
+ comando frutivia-wallpapers (slideshow incluso) e tema SDDM. Arte
+ original; nenhum arquivo proprietário. Origem/licença por imagem em
+ wallpapers.md na documentação do pacote.
+
+Package: frutivia-gaming
+Version: 0.1.3
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 116
+Depends: steam-installer, steam-devices, lutris, gamemode, mangohud, goverlay, vkbasalt, mesa-vulkan-drivers, libvulkan1, vulkan-tools, obs-studio, earlyoom, irqbalance, flatpak, xdg-desktop-portal-kde, wine64, winetricks, curl, python3, retroarch, libretro-snes9x, libretro-genesisplusgx, libretro-gambatte, libretro-mgba, libretro-nestopia, frutivia-tv
+Recommends: dolphin-emu, mgba-qt, frutivia-themes, frutivia-branding, fonts-selawik
+Conflicts: aurora-gaming
+Replaces: aurora-gaming
+Filename: pool/main/f/frutivia-gaming/frutivia-gaming_0.1.3_all.deb
+Size: 12156
+MD5sum: bede1db1d93881745b334f98d8137d71
+SHA1: f2910fd583a7fb29d433e712c8e739dd701eeb4c
+SHA256: e0ca57c7a14a207db99c3d708086dc6a0eb7dd1ee2c19a7c973dea0e7335855d
+Section: metapackages
+Priority: optional
+Description: Frutivia Gaming (metapacote gamer)
+ Edição gamer da Frutivia sobre o Debian 13 (trixie) com KDE
+ Plasma 6: Steam (contrib, multiarch i386), Lutris, Wine/Winetricks,
+ Vulkan Mesa 32/64, GameMode, MangoHud, GOverlay, vkBasalt, OBS e a
+ Central Gamer Frutivia (instaladores oficiais de GE-Proton, Heroic,
+ Bottles, Android/Waydroid, RecompLauncher e Moonlight, modo jogo
+ sem blur e diagnóstico; RetroArch e Modo TV (Kodi) vêm junto;
+ RecompLauncher usa a cópia legítima do usuário).
+ O vidro voltou. O futuro também.
+
+Package: frutivia-l10n-pangermanika
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 20
+Depends: libc-bin
+Conflicts: aurora-l10n-pangermanika
+Replaces: aurora-l10n-pangermanika
+Filename: pool/main/f/frutivia-l10n-pangermanika/frutivia-l10n-pangermanika_0.1.0_all.deb
+Size: 2840
+MD5sum: 0c66bc5a91e8ed23b7aea49f643acfb8
+SHA1: 3c1c2ef1aaeb48f2faa91ffae20da166c24e4bad
+SHA256: 824571f8d90a17a3573c659c5c997edd821137fee4126c2ac94becba24b2d9b9
+Section: localization
+Priority: optional
+Description: Locale Pangermanika (pgm_XX) da Frutivia
+ Definição de locale glibc pgm_XX (código privado documentado: Pangermanika
+ não tem código ISO oficial) compilada no postinst via localedef.
+ Língua nova de palavras compartilhadas entre línguas germânicas. O KDE Plasma inteiro não está traduzido; o restante cai
+ para pt_BR/en.
+
+Package: frutivia-l10n-panromana
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 28
+Depends: libc-bin
+Conflicts: aurora-l10n-panromana
+Replaces: aurora-l10n-panromana
+Filename: pool/main/f/frutivia-l10n-panromana/frutivia-l10n-panromana_0.1.0_all.deb
+Size: 3940
+MD5sum: 1815a9e6e04b780ac82af9768d8996c0
+SHA1: 8a4ca9cf26ab5053b51d0f896c95fb0292e04d1f
+SHA256: c88bd3808752d02fa5ed95d4e5253349741d72906bce96bd9a2fd726d26c7b46
+Section: localization
+Priority: optional
+Description: Locale Panromana (prm_XX) da Frutivia
+ Definição de locale glibc prm_XX (código privado documentado: Panromana
+ não tem código ISO oficial) compilada no postinst via localedef.
+ Língua nova de palavras compartilhadas entre línguas românicas. O KDE Plasma inteiro não está traduzido; o restante cai
+ para pt_BR/en.
+
+Package: frutivia-l10n-pansinika
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 20
+Depends: libc-bin
+Conflicts: aurora-l10n-pansinika
+Replaces: aurora-l10n-pansinika
+Filename: pool/main/f/frutivia-l10n-pansinika/frutivia-l10n-pansinika_0.1.0_all.deb
+Size: 2858
+MD5sum: 840372dbb5b3e0ee9a6c595e9bf0984f
+SHA1: d44c2fb5405be2720888eab8fae0b054f9d4421b
+SHA256: fad355e3e15ab3dfdb65f72f235510638505eeb6a7b6531964d3b7997b816819
+Section: localization
+Priority: optional
+Description: Locale Pansinika/Tongmun (psn_XX) da Frutivia
+ Definição de locale glibc psn_XX (código privado documentado: Pansinika/Tongmun
+ não tem código ISO oficial) compilada no postinst via localedef.
+ Língua nova do vocabulário sino-xênico (China/Coreia/Japão/Vietnã). O KDE Plasma inteiro não está traduzido; o restante cai
+ para pt_BR/en.
+
+Package: frutivia-sounds
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 11808
+Depends: python3, python3-tk
+Recommends: pulseaudio-utils | pipewire, ffmpeg, sound-theme-freedesktop, frutivia-themes, frutivia-branding
+Conflicts: frutivia-sounds-legacy, aurora-sounds
+Replaces: aurora-sounds
+Filename: pool/main/f/frutivia-sounds/frutivia-sounds_0.1.0_all.deb
+Size: 7877262
+MD5sum: 8c3ac0a79b60e39d9ea0186950ac04e8
+SHA1: 93fa897edbeb804baa18d64eb81242a55f18fdc5
+SHA256: f1d7bff6f3d42528a46b4a7e795274fbee6625740cd6f38dd2e9ef03acc94eec
+Section: sound
+Priority: optional
+Description: Esquemas de sons originais da Frutivia + Frutivia Sons
+ 14 esquemas completos (41 eventos freedesktop/KDE cada), todos
+ sintetizados localmente, sem arquivos da Microsoft: Frutivia
+ (padrão suave), Tarde Dourada, Caligrafia, Personagens, Metrópole,
+ Delta, Festival, Jardim, Herança, Paisagem, Excêntrico, Raga,
+ Savana e Sonata. Frutivia Sons troca/ouve/personaliza cada evento,
+ salva esquema próprio, importa/exporta e tem perfis de
+ acessibilidade sonora (suave/reduzido/silencioso).
+ O vidro voltou. O futuro também.
+
+Package: frutivia-sounds-legacy
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 916
+Depends: python3
+Recommends: pulseaudio-utils | pipewire, sound-theme-freedesktop
+Conflicts: frutivia-sounds, aurora-sounds-legacy
+Replaces: aurora-sounds-legacy
+Filename: pool/main/f/frutivia-sounds-legacy/frutivia-sounds-legacy_0.1.0_all.deb
+Size: 616176
+MD5sum: 1e3afb20dcad76b6dbec4eeef4e7ccc8
+SHA1: cf3ad652faa94f88ae681c10fd438ac24cb54c54
+SHA256: 57478960427f709c4c04d182e6bdf706daa88c2bdba24f23759aae343d7173dc
+Section: sound
+Priority: optional
+Description: Esquema de sons leve da Frutivia Legacy (32-bit)
+ Variante enxuta para hardware antigo: só o esquema padrão Frutivia
+ (41 eventos .ogg, perfil suave) e o Frutivia Sons em linha de
+ comando, sem a GUI e sem os outros 13 esquemas.
+
+Package: frutivia-themes
+Version: 0.1.1
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Depends: plasma-desktop
+Filename: pool/main/f/frutivia-themes/frutivia-themes_0.1.1_all.deb
+Size: 9756560
+MD5sum: aee3d26460093e847baf8b05529fb899
+SHA1: 4837c09f0eda4a710e69b89d04c2b92428d35f70
+SHA256: e14ebf11e1fab183804a7dc3e5108a4e74ac01607a5f418fcffcab361c69c090
+Description: Frutivia Plasma themes (Frutivia Glass and Liquid Glass)
+ Look-and-feel packages org.frutivia.frutiviaglass.desktop and
+ org.frutivia.liquidglass.desktop, desktop themes FrutiviaGlass and
+ LiquidGlass, color schemes FrutiviaGlass and
+ LiquidGlass, icon themes and wallpapers for the Frutivia
+ Frutiger Aero desktop. Original artwork; no proprietary assets.
+
+Package: frutivia-tv
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 72
+Depends: kodi, kodi-peripheral-joystick, kodi-inputstream-adaptive, cec-utils, mesa-va-drivers, mesa-vdpau-drivers, vainfo, vdpauinfo, flatpak, python3, python3-tk, curl, gnupg, ca-certificates
+Recommends: retroarch, intel-media-va-driver, frutivia-themes, frutivia-branding, fonts-selawik
+Conflicts: frutivia-tv-legacy, aurora-tv
+Replaces: aurora-tv
+Filename: pool/main/f/frutivia-tv/frutivia-tv_0.1.0_all.deb
+Size: 12204
+MD5sum: a578cd3bc550ff9270882b1b6d3647e9
+SHA1: 0ea01f518517c8e5c77d33246560b3af9236e632
+SHA256: 7f75923057c5f304e3d98fe5517799ae9dee01ceac791b7879301e86fdfc106d
+Section: metapackages
+Priority: optional
+Description: Modo TV da Frutivia (metapacote opcional)
+ Frutivia também é para a sua TV: launcher fullscreen 10-foot com
+ fontes grandes, controle/gamepad e botão voltar ao desktop, Kodi
+ real do Debian 13 (trixie) com tema de cores Frutivia para a
+ skin Estuary, HDMI-CEC (libcec), VA-API/VDPAU e instaladores de um
+ clique pelas fontes oficiais (Jellyfin, Plex HTPC, Stremio,
+ FreeTube, Spotify, Moonlight, RetroArch). Sem quarta ISO: pacote
+ opcional recomendado para principal/Gaming.
+ O vidro voltou. O futuro também.
+
+Package: frutivia-tv-legacy
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 56
+Depends: kodi, kodi-peripheral-joystick, cec-utils, mesa-va-drivers, vainfo, python3, python3-tk
+Conflicts: frutivia-tv, aurora-tv-legacy
+Replaces: aurora-tv-legacy
+Filename: pool/main/f/frutivia-tv-legacy/frutivia-tv-legacy_0.1.0_all.deb
+Size: 8762
+MD5sum: daf5974fc53fa78145acd178cbb341ae
+SHA1: 6a8aaa4100f6a78549b0cbc0fa36c665ffefdb6a
+SHA256: 30690441d0ae50a5885ed4b5a9f8aee9b3ba82d9104ac817c5ca8ba15f58e064
+Section: metapackages
+Priority: optional
+Description: Modo TV leve da Frutivia Legacy (32-bit)
+ Variante enxuta do Modo TV para hardware antigo: launcher
+ fullscreen, Kodi do Debian com tema de cores Frutivia e
+ HDMI-CEC, sem Waydroid, sem Flatpak e sem instaladores externos.
+
+Package: frutivia-wallpaper-studio
+Version: 0.1.0
+Architecture: all
+Maintainer: Frutivia <frutivia@localhost>
+Installed-Size: 64
+Depends: python3
+Conflicts: aurora-wallpaper-studio
+Replaces: aurora-wallpaper-studio
+Filename: pool/main/f/frutivia-wallpaper-studio/frutivia-wallpaper-studio_0.1.0_all.deb
+Size: 12144
+MD5sum: 1c96d2389c239737b1ab8f417655fd53
+SHA1: 8813bf9026d8b77f34fb2356a1d3832a74a2b4c4
+SHA256: cf408b5943760e093c849370e1b051e7cc0c5b0f42f8a194f63f37e4e6ba40d9
+Section: graphics
+Priority: optional
+Description: Frutivia Wallpaper Studio (gerador de wallpapers Frutiger Aero)
+ Ferramenta de linha de comando que gera papéis de parede via API
+ Higgsfield com a chave do próprio usuário (opcional, com aviso de
+ custo; --dry-run funciona offline, sem chave). Só biblioteca padrão
+ do Python 3.
+

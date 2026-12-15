@@ -1,0 +1,37 @@
+Architectures: amd64 i386 all
+Codename: frutivia
+Components: main
+Date: Sun, 13 Dec 2026 12:53:01 +0000
+Description: Repositório APT da Frutivia (Debian 13 + KDE Plasma 6, pt-BR)
+Label: Frutivia
+Origin: Frutivia
+Suite: frutivia
+Version: 0.1.0
+MD5Sum:
+ a5314e27650536f669b7a5833d0a31bf            12215 main/binary-all/Packages
+ 54a52a02b7b5bf73b09908a64f309475             4501 main/binary-all/Packages.gz
+ a5314e27650536f669b7a5833d0a31bf            12215 main/binary-amd64/Packages
+ 54a52a02b7b5bf73b09908a64f309475             4501 main/binary-amd64/Packages.gz
+ a5314e27650536f669b7a5833d0a31bf            12215 main/binary-i386/Packages
+ 54a52a02b7b5bf73b09908a64f309475             4501 main/binary-i386/Packages.gz
+SHA1:
+ 89d2bba1e724bdef4cc235750ead769b6d131e38            12215 main/binary-all/Packages
+ 9bec893a084681fa4d86c24df8d51c40e8b0f661             4501 main/binary-all/Packages.gz
+ 89d2bba1e724bdef4cc235750ead769b6d131e38            12215 main/binary-amd64/Packages
+ 9bec893a084681fa4d86c24df8d51c40e8b0f661             4501 main/binary-amd64/Packages.gz
+ 89d2bba1e724bdef4cc235750ead769b6d131e38            12215 main/binary-i386/Packages
+ 9bec893a084681fa4d86c24df8d51c40e8b0f661             4501 main/binary-i386/Packages.gz
+SHA256:
+ db90a801bf0e90c373ba7db468590d24c7524b61ac61a332832c3298c0ce4802            12215 main/binary-all/Packages
+ 50e9f7ea49b4b797e9ba2480604dadd79b8e691934147b19d2b8a9334a54083a             4501 main/binary-all/Packages.gz
+ db90a801bf0e90c373ba7db468590d24c7524b61ac61a332832c3298c0ce4802            12215 main/binary-amd64/Packages
+ 50e9f7ea49b4b797e9ba2480604dadd79b8e691934147b19d2b8a9334a54083a             4501 main/binary-amd64/Packages.gz
+ db90a801bf0e90c373ba7db468590d24c7524b61ac61a332832c3298c0ce4802            12215 main/binary-i386/Packages
+ 50e9f7ea49b4b797e9ba2480604dadd79b8e691934147b19d2b8a9334a54083a             4501 main/binary-i386/Packages.gz
+SHA512:
+ ba50de74451d15679619179772ebac3d5c2d282ad51080bd3d3f3a6570fe926fce272fbb3ac14434b3be09f3848645bc08d73ce0c4127cfe62b824181d940973            12215 main/binary-all/Packages
+ 0f166962de128825ff8accb4434fbe399ba284c15aef6a2a59c12805fda3d44727b828a5701b66170f64778225eae7356da1118ab8cabadd76af17e70b8f19f2             4501 main/binary-all/Packages.gz
+ ba50de74451d15679619179772ebac3d5c2d282ad51080bd3d3f3a6570fe926fce272fbb3ac14434b3be09f3848645bc08d73ce0c4127cfe62b824181d940973            12215 main/binary-amd64/Packages
+ 0f166962de128825ff8accb4434fbe399ba284c15aef6a2a59c12805fda3d44727b828a5701b66170f64778225eae7356da1118ab8cabadd76af17e70b8f19f2             4501 main/binary-amd64/Packages.gz
+ ba50de74451d15679619179772ebac3d5c2d282ad51080bd3d3f3a6570fe926fce272fbb3ac14434b3be09f3848645bc08d73ce0c4127cfe62b824181d940973            12215 main/binary-i386/Packages
+ 0f166962de128825ff8accb4434fbe399ba284c15aef6a2a59c12805fda3d44727b828a5701b66170f64778225eae7356da1118ab8cabadd76af17e70b8f19f2             4501 main/binary-i386/Packages.gz
